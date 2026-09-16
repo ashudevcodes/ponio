@@ -8,7 +8,7 @@ RAYLIB_DIR ?= lib/raylib
 
 CC = gcc
 CFLAGS = -Wall -Wextra -O2 -pthread -I$(RAYLIB_DIR)/include
-LIBS = -L$(RAYLIB_DIR)/lib -l:libraylib.a -lm -lpthread -ldl -lrt -lX11 -levdev -I/usr/include/libevdev-1.0
+LIBS = -L$(RAYLIB_DIR) -l:libraylib.a -lm -lpthread -ldl -lrt -lX11 -levdev -I/usr/include/libevdev-1.0
 
 TARGET = ponio
 GDBTARGET = ponioGdb
