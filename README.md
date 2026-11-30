@@ -1,10 +1,10 @@
-<h1>Ponio</h1>
+# Ponio
 
-> A virtual gamepad Linux server for the [Ponio Mobile Application](https://github.com/ashudevcodes/ponio_android_controller)
+A virtual gamepad Linux server for the [Ponio Mobile Application](https://github.com/ashudevcodes/ponio_android_controller)
 
-Transform your Android phone into a wireless gamepad for Linux gaming! (ARCH Btw)
+Transform your Android phone into a wireless gamepad for Linux gaming! (ARCH btw)
 
-<kbd><img width="1919" height="1079" alt="ponioWithGame" src="https://github.com/user-attachments/assets/e1d49089-2e2d-4729-bc17-39385c2a4dd0" /></kbd>
+<img width="1919" height="1079" alt="ponioWithGame" src="https://github.com/user-attachments/assets/e1d49089-2e2d-4729-bc17-39385c2a4dd0" />
 
 ## Features
 - Wireless control over TCP (UDP coming soon... i guess)
@@ -38,7 +38,7 @@ Transform your Android phone into a wireless gamepad for Linux gaming! (ARCH Btw
 > [!NOTE]
 > This will download **ponio** to the current directory and make the downloaded file executable
 
-```sh 
+```sh
 
 curl -L -o ponio https://github.com/ashudevcodes/ponio/releases/latest/download/ponio
 chmod +x ponio
@@ -63,3 +63,7 @@ chmod +x ponio
 ## Contributing
 
 Got ideas? Cool. Issues? Sure. Pull requests? Why not
+
+---
+
+**Disclaimer:** I am not currently maintaining this because I am gaming these days.
